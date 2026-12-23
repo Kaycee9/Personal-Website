@@ -1,11 +1,11 @@
 # Kelechi Chibundu: personal website
 
-A plain HTML site (no build step). Everything lives in `index.html`.
+A plain HTML site. Everything lives in `index.html`.
 
 ## Files
 - `index.html`: all content and styling
 - `images/`: photos (profile.jpg is the top photo, smile.jpg is the contact photo)
-- `Kelechi-Chibundu-CV.pdf`: the Download CV button. Replace it with a new PDF of the same name to update.
+- `Kelechi-Chibundu-CV.pdf`: the Download CV button.
 
 ## Common edits (open index.html and search for the text)
 
