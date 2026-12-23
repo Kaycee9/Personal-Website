@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelechi Chibundu</title>
+<meta name="description" content="Kelechi Chibundu is a machine learning researcher building fair, robust and reliable AI systems for healthcare and speech technology, with a focus on under-resourced settings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1a26;--muted:#5e5a6b;--rule:#e7e4ee;--purple:#6a3fb5;--wash:#f5f1fb;--bg:#fff;
+--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--purple);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:3.75rem}
+nav .name{font:500 1.15rem var(--serif);color:var(--ink);text-decoration:none}
+nav ul{display:flex;gap:1.5rem;list-style:none;font-size:.95rem}
+nav ul a{color:var(--muted);text-decoration:none}
+nav ul a:hover{color:var(--purple)}
+header{padding:5.5rem 0 4.5rem;display:grid;grid-template-columns:1fr 15rem;gap:3.5rem;align-items:center}
+h1{font:400 clamp(2.2rem,5.2vw,3.4rem)/1.08 var(--serif);letter-spacing:-.015em;margin-bottom:1.5rem}
+.lede{font:400 1.3rem/1.55 var(--serif);color:var(--muted);max-width:34rem}
+.links{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;margin-top:2rem;font-weight:500}
+.btn{background:var(--purple);color:#fff;padding:.65rem 1.25rem;border-radius:999px;text-decoration:none}
+.btn:hover{background:#56309a}
+.photo{aspect-ratio:4/5;border-radius:1.25rem;background:var(--wash);position:relative;overflow:hidden;display:grid;place-items:center;font:400 4rem var(--serif);color:var(--purple)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+section{padding:4.5rem 0;border-top:1px solid var(--rule)}
+h2{font:400 2rem/1.2 var(--serif);margin-bottom:2rem}
+h3{font:500 1.2rem/1.35 var(--serif);margin-bottom:.35rem}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 3.5rem}
+.story p{font:400 1.15rem/1.75 var(--serif)}
+.story .wide{grid-column:1/-1;font-size:1.3rem;max-width:44rem}
+.themes{display:grid;grid-template-columns:repeat(2,1fr);gap:2.5rem 3.5rem}
+.themes p,.item p,.muted{color:var(--muted)}
+.pub{padding:1.5rem 0;border-bottom:1px solid var(--rule)}
+.pub:first-of-type{padding-top:0}
+.pub .venue{display:inline-block;background:var(--wash);color:var(--purple);font-size:.85rem;font-weight:600;padding:.2rem .7rem;border-radius:999px;margin:.6rem 0 .5rem}
+.pub .authors{font-size:.95rem;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:2.5rem 3.5rem}
+.timeline{list-style:none;border-left:2px solid var(--rule);padding-left:2rem}
+.timeline li{position:relative;padding-bottom:2.25rem}
+.timeline li::before{content:"";position:absolute;left:calc(-2rem - 6px);top:.55rem;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--purple)}
+.year{font:500 .95rem var(--sans);color:var(--purple);margin-bottom:.25rem}
+.list{list-style:none}
+.list li{padding:1rem 0;border-bottom:1px solid var(--rule)}
+.list li:last-child{border-bottom:0}
+.list strong{font-weight:600}
+.contact{text-align:left;padding-bottom:6rem}
+.contact p{font:400 1.3rem/1.6 var(--serif);max-width:38rem;margin-bottom:1.75rem}
+footer{border-top:1px solid var(--rule);padding:2rem 0;font-size:.9rem;color:var(--muted)}
+@media (max-width:760px){
+ nav ul{display:none}
+ header{grid-template-columns:1fr;padding:3rem 0;gap:2rem}
+ .photo{max-width:13rem;order:-1}
+ .story,.themes,.grid2{grid-template-columns:1fr}
+}
+.photo img{object-position:50% 22%}
+.carousel{position:relative}
+.track{display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:.5rem}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 min(26rem,85%);scroll-snap-align:start;margin:0}
+.slide img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:1rem;background:var(--wash);display:block}
+.slide.wide img{aspect-ratio:4/5}
+.slide figcaption{margin-top:.85rem}
+.slide figcaption strong{display:block;font:500 1.1rem/1.35 var(--serif)}
+.slide figcaption span{color:var(--muted);font-size:.95rem}
+.controls{display:flex;gap:.75rem;margin-top:1.5rem}
+.controls button{width:2.75rem;height:2.75rem;border-radius:50%;border:1px solid var(--rule);background:#fff;color:var(--purple);font-size:1.2rem;cursor:pointer}
+.controls button:hover{border-color:var(--purple)}
+.contact-grid{display:grid;grid-template-columns:1fr 14rem;gap:3.5rem;align-items:center}
+.contact-grid img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:1.25rem}
+@media (max-width:760px){.contact-grid{grid-template-columns:1fr}.contact-grid img{max-width:13rem}}
+.news{list-style:none}
+.news li{display:grid;grid-template-columns:7rem 1fr;gap:1.5rem;padding:1rem 0;border-bottom:1px solid var(--rule)}
+.news li:last-child{border-bottom:0}
+.news time{color:var(--purple);font-weight:600;font-size:.95rem;padding-top:.1rem}
+@media (max-width:760px){.news li{grid-template-columns:1fr;gap:.2rem}}
+.topics{list-style:none;display:flex;flex-wrap:wrap;gap:.75rem}
+.topics li{background:var(--wash);color:var(--ink);padding:.55rem 1.1rem;border-radius:999px;font-weight:500}
+.yr{display:grid;grid-template-columns:6rem 1fr;gap:1.5rem;padding:1.5rem 0;border-top:1px solid var(--rule)}
+.yr:first-of-type{border-top:0;padding-top:0}
+.yr h3{font:400 1.6rem var(--serif);color:var(--purple)}
+.yr ul{list-style:none}
+.yr li{padding:.45rem 0}
+.mo{display:inline-block;min-width:2.6rem;margin-right:.5rem;color:var(--purple);font-weight:600;font-size:.95rem}
+@media (max-width:760px){.yr{grid-template-columns:1fr;gap:.5rem}}
+.yr{display:block;padding:0;border-top:1px solid var(--rule)}
+.yr:last-of-type{border-bottom:1px solid var(--rule)}
+.yr summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:1.1rem 0;font:400 1.6rem var(--serif);color:var(--purple)}
+.yr summary::-webkit-details-marker{display:none}
+.yr summary::after{content:"+";font:400 1.6rem var(--sans);color:var(--purple)}
+.yr[open] summary::after{content:"\2212"}
+.yr ul{padding:0 0 1.25rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.75rem}
+.tabs button{font:600 1rem var(--sans);padding:.5rem 1.3rem;border-radius:999px;border:1px solid var(--rule);background:#fff;color:var(--muted);cursor:pointer}
+.tabs button:hover{border-color:var(--purple);color:var(--purple)}
+.tabs button[aria-selected="true"]{background:var(--purple);border-color:var(--purple);color:#fff}
+.panel ul{list-style:none}
+.panel li{padding:.8rem 0;border-bottom:1px solid var(--rule)}
+.panel li:last-child{border-bottom:0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+ <a class="name" href="#top">Kelechi Chibundu</a>
+ <ul><li><a href="#story">Story</a></li><li><a href="#research">Research</a></li><li><a href="#work">Work</a></li><li><a href="#moments">Moments</a></li><li><a href="#updates">Updates</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<main class="wrap" id="top">
+<header>
+ <div>
+  <h1>I build AI solutions that are sustainable, robust and reliable across diverse populations.</h1>
+  <p class="lede">I’m Kelechi Chibundu, a recent Mechatronics Engineering graduate and independent researcher at ML Collective. My research centres on deep learning for diagnostic imaging, biomedical informatics, bias mitigation, speech and language processing, and robustness in under-resourced medical settings. Essentially, I aim to build AI solutions tailored for people in Africa.</p>
+  <div class="links">
+   <a class="btn" href="mailto:kceechibundu@gmail.com">Email me</a>
+   <a href="Kelechi-Chibundu-CV.pdf">Download CV</a>
+   <a href="https://linkedin.com/in/kelechiChibundu">LinkedIn</a>
+   <a href="https://github.com/kelechi">GitHub</a>
+  </div>
+ </div>
+  <div class="photo">KC<img src="images/profile.jpg" alt="Portrait of Kelechi Chibundu" onerror="this.remove()"></div>
+</header>
+
+<section id="story">
+ <h2>My story</h2>
+ <div class="story">
+  <p class="wide">I have always been fascinated by technology, and as someone who loves numbers, choosing engineering was an easy decision.</p>
+  <p>I studied Mechatronics Engineering at FUNAAB because it let me explore mechanics, electronics and computing together, and I graduated with First Class Honours as the best graduating student in my department and college. Along the way, I came to see AI as the smartest way to put technology to work, so I turned to research.</p>
+  <p>Healthcare became my focus because it is where I resonate most. My personal experience with sickle cell disease first drew me to it, and it still shapes the questions I ask. That is why I want to build systems that Africans can rely on without bias. </p>
+ </div>
+</section>
+<section id="research">
+ <h2>Research interests</h2>
+ <ul class="topics">
+  <li>Deep learning for diagnostic imaging</li>
+  <li>Biomedical informatics</li>
+  <li>Bias mitigation</li>
+  <li>Speech and language processing</li>
+  <li>Robustness in under-resourced medical settings</li>
+ </ul>
+</section>
+
+<section id="publications">
+ <h2>Publications</h2>
+ <div class="pub">
+  <h3>VAMAE: Vessel-Aware Masked Autoencoders for OCT-Angiography</h3>
+  <span class="venue">ICPR 2026, Springer</span>
+  <p class="authors">Abolade, I., Mireku, P., <strong>Chibundu, K.</strong>, Omoigui, P., Idoko, E., Ododo, P., Odelola, S.</p>
+ </div>
+ <div class="pub">
+  <h3>Task-Critical Word Error Rate: Extending Entity-Focused Evaluation to Voice Commands in African-Accented Speech</h3>
+  <span class="venue">NeurIPS 2026 Workshops: Women in Machine Learning and Global South</span>
+  <p class="authors"><strong>Chibundu, K.</strong></p>
+ </div>
+</section>
+
+<section id="work">
+ <h2>Selected work</h2>
+ <div class="grid2">
+  <div class="item"><h3>Vessel-aware self-supervised learning for OCT angiography</h3><p>A framework using contrastive learning and vessel-aware pretext tasks to capture sparse filamentary structures, enabling unsupervised vessel enhancement for retinal pathology diagnosis.</p></div>
+  <div class="item"><h3>Task-Critical Word Error Rate (TC-WER)</h3><p>A metric for command-critical word errors in voice interfaces, with a country-stratified evaluation using Whisper and AfriSpeech-200 to test whether similar aggregate error rates hide disparities across African English accents.</p></div>
+  <div class="item"><h3>Facial recognition fairness across African ethnic groups</h3><p>Studying bias with fairness metrics and adversarial debiasing to improve robustness and equity in cross-population deployment.</p></div>
+  <div class="item"><h3>Maternify</h3><p>An ML-powered maternal health chatbot, presented at Deep Learning Indaba 2024 and placed top 5 nationally in the Microsoft Ambassador AI Challenge.</p></div>
+  <div class="item"><h3>Semi-autonomous surveillance robot</h3><p>A robot combining YOLOv11 real-time object detection and threat classification with deep reinforcement learning for obstacle avoidance and path planning.</p></div>
+  <div class="item"><h3>Speech-to-action smart office</h3><p>A pipeline using Gemini to turn spoken requests into calendar scheduling, time and weather responses, and actuator-based temperature control.</p></div>
+ </div>
+</section>
+<section id="moments">
+ <h2>Moments along the way</h2>
+ <div class="carousel">
+  <div class="track" id="track" tabindex="0" aria-label="Photo gallery">
+  <figure class="slide"><img src="images/bgs-1.jpg" alt="Best Graduating Student, College of Engineering" loading="lazy"><figcaption><strong>Best Graduating Student, College of Engineering</strong><span>Receiving the merit award at the FUNAAB College of Engineering and NSE induction ceremony.</span></figcaption></figure>
+  <figure class="slide"><img src="images/bgs-2.jpg" alt="Celebrating with faculty" loading="lazy"><figcaption><strong>Celebrating with faculty</strong><span>With faculty and guests at the induction ceremony.</span></figcaption></figure>
+  <figure class="slide"><img src="images/pycon-1.jpg" alt="PyCon Africa 2024, Accra" loading="lazy"><figcaption><strong>PyCon Africa 2024, Accra</strong><span>Opening my talk, “Building Intelligent Robots with Python, ROS and Machine Learning.”</span></figcaption></figure>
+  <figure class="slide"><img src="images/pycon-2.jpg" alt="On stage at PyCon Africa" loading="lazy"><figcaption><strong>On stage at PyCon Africa</strong><span>Walking through how automation and AI come together in real robots.</span></figcaption></figure>
+  <figure class="slide"><img src="images/mlc-1.jpg" alt="ML Collective: “Whose Intelligence?”" loading="lazy"><figcaption><strong>ML Collective: “Whose Intelligence?”</strong><span>Volunteering at the workshop on building AI in Africa without frontier model dependency.</span></figcaption></figure>
+  <figure class="slide"><img src="images/mlc-2.jpg" alt="Conversations at the ML Collective booth" loading="lazy"><figcaption><strong>Conversations at the ML Collective booth</strong><span>Talking with researchers and students about the workshop.</span></figcaption></figure>
+  <figure class="slide"><img src="images/proxynet.jpg" alt="Proxynet Communications" loading="lazy"><figcaption><strong>Proxynet Communications</strong><span>Mechatronics engineering internship working on robotics, computer vision and ML deployment.</span></figcaption></figure>
+  <figure class="slide"><img src="images/speaking.jpg" alt="Leading a discussion" loading="lazy"><figcaption><strong>Leading a discussion</strong><span>Sharing ideas on technology and careers with students and peers.</span></figcaption></figure>
+  <figure class="slide"><img src="images/mlsa-session.jpg" alt="Microsoft Learn Student Ambassadors" loading="lazy"><figcaption><strong>Microsoft Learn Student Ambassadors</strong><span>Hosting “Visual Studio 101: Tips and Hidden Features” as a Student Ambassador.</span></figcaption></figure>
+  </div>
+  <div class="controls"><button type="button" aria-label="Previous photo" onclick="slide(-1)">&#8592;</button><button type="button" aria-label="Next photo" onclick="slide(1)">&#8594;</button></div>
+ </div>
+</section>
+
+<section id="updates">
+ <h2>Updates</h2>
+ <div class="tabs" role="tablist" aria-label="Updates by year"><button type="button" role="tab" id="t2026" aria-controls="p2026" aria-selected="true" tabindex="0">2026</button><button type="button" role="tab" id="t2025" aria-controls="p2025" aria-selected="false" tabindex="-1">2025</button><button type="button" role="tab" id="t2024" aria-controls="p2024" aria-selected="false" tabindex="-1">2024</button><button type="button" role="tab" id="t2023" aria-controls="p2023" aria-selected="false" tabindex="-1">2023</button></div>
+  <div role="tabpanel" id="p2026" aria-labelledby="t2026" class="panel">
+   <ul>
+    <li>Invited speaker at the IEEE × FUTMINNA panel session on writing winning applications.</li>
+    <li><strong>TC-WER</strong> accepted at the Women in Machine Learning and Global South workshops at NeurIPS 2026, with a $2,100 WiML travel grant.</li>
+    <li>Selected as a mentee in the 2026 WiML mentor–mentee cohort.</li>
+    <li>Selected for the AFOX/AfriSoc mentorship program.</li>
+    <li>Awarded an accommodation and registration grant to attend Deep Learning Indaba 2026.</li>
+    <li>Presented <strong>VAMAE</strong> at ICPR 2026 in Lyon, France.</li>
+    <li>Awarded a $3,300 IDEA travel grant for the Conference on Automation Science and Engineering (CASE).</li>
+    <li>Graduated with First Class Honours as Best Graduating Student in Mechatronics Engineering and in the College of Engineering, FUNAAB.</li>
+   </ul>
+  </div>
+  <div role="tabpanel" id="p2025" aria-labelledby="t2025" class="panel" hidden>
+   <ul>
+    <li>Awarded a travel grant of over $2,000 to attend PyCon US 2025.</li>
+    <li>Selected as a Her Next Step fellow.</li>
+   </ul>
+  </div>
+  <div role="tabpanel" id="p2024" aria-labelledby="t2024" class="panel" hidden>
+   <ul>
+    <li>Accepted and sponsored to speak at PyCon Africa 2024 on building intelligent robots with Python, ROS and machine learning.</li>
+    <li>Presented a poster on <strong>Maternify</strong> at Deep Learning Indaba 2024.</li>
+    <li>Built <strong>Maternify</strong>, an ML-powered prenatal care chatbot, with Toyibat Adele, Ilerioluwakiiye Abolade and Muslimah Sarumi. We ranked top 5 in the Microsoft Ambassadors’ AI Challenge.</li>
+   </ul>
+  </div>
+  <div role="tabpanel" id="p2023" aria-labelledby="t2023" class="panel" hidden>
+   <ul>
+    <li>Became a Microsoft Learn Student Ambassador.</li>
+    <li>Awarded the Ojah Scholarship Foundation grant.</li>
+   </ul>
+  </div>
+</section>
+<section id="contact" class="contact">
+ <div class="contact-grid">
+  <div>
+   <h2>Get in touch</h2>
+   <p>I’m looking for graduate research positions, research internships and AI engineering roles. If my work connects with yours, I’d be glad to hear from you.</p>
+   <div class="links"><a class="btn" href="mailto:kceechibundu@gmail.com">kceechibundu@gmail.com</a><a href="Kelechi-Chibundu-CV.pdf">Download CV</a></div>
+  </div>
+  <img src="images/smile.jpg" alt="Kelechi Chibundu smiling" loading="lazy">
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Kelechi Chibundu</div></footer>
+<script>
+function slide(d){const t=document.getElementById('track');const w=t.querySelector('.slide').offsetWidth+20;
+if(d>0&&t.scrollLeft+t.clientWidth>=t.scrollWidth-5)t.scrollTo({left:0,behavior:'smooth'});
+else if(d<0&&t.scrollLeft<=5)t.scrollTo({left:t.scrollWidth,behavior:'smooth'});
+else t.scrollBy({left:d*w,behavior:'smooth'});}
+</script>
+<script>
+(function(){const tabs=[...document.querySelectorAll('.tabs [role=tab]')];
+function show(t){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});t.focus();}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>show(t));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(tabs[(i+1)%tabs.length]);if(e.key==='ArrowLeft')show(tabs[(i-1+tabs.length)%tabs.length]);});});})();
+</script>
+</body>
+</html>
